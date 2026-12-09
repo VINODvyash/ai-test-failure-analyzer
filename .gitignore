@@ -1,5 +1,7 @@
 __pycache__/
+*.pyc
 .pytest_cache/
 failures/
 reports/
 .env
+ai_test_report.html
