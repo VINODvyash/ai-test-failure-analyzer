@@ -1,7 +1,11 @@
 __pycache__/
 *.pyc
 .pytest_cache/
-failures/
-reports/
+.ruff_cache/
+.venv/
 .env
-ai_test_report.html
+aitf-results/
+dist/
+build/
+*.egg-info/
+.coverage
