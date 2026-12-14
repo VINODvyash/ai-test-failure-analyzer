@@ -8,7 +8,7 @@ version = "2.0.0"
 description = "pytest plugin that turns failing tests (incl. Playwright) into deduplicated, shareable bug reports, with optional AI diagnosis."
 readme = "README.md"
 license = { text = "MIT" }
-requires-python = ">=3.9"
+requires-python = ">=3.10"
 authors = [{ name = "Vinod Vyash" }]
 keywords = ["pytest", "playwright", "bug-report", "test-failure", "flaky-tests", "qa", "ai"]
 classifiers = [
