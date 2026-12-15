@@ -61,5 +61,5 @@ def flaky_score(outcomes: list[str]) -> float:
     """0..1. A test that flips between pass and fail is flaky; always-failing is not."""
     if len(outcomes) < 3:
         return 0.0
-    flips = sum(1 for a, b in zip(outcomes, outcomes[1:]) if a != b)
+    flips = sum(1 for a, b in zip(outcomes, outcomes[1:], strict=False) if a != b)
     return round(min(1.0, flips / (len(outcomes) - 1)), 2)
